@@ -1,0 +1,3 @@
+scenario,breakeven_P10,breakeven_P50,breakeven_P90,P(breakeven > 0),P(breakeven >= 30),heat_used_share_P50,capture_ratio_mean,lcoh_credit_P10,lcoh_credit_P50,lcoh_credit_P90
+Conventional network (booster heat pump),-31.979,-13.812,-0.218,0.095,0.000,0.736,0.950,0.000,0.000,0.000
+Low-temperature network (direct use),7.031,20.850,30.616,0.968,0.116,0.777,0.960,0.062,0.188,0.284

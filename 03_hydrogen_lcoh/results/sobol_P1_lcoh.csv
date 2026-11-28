@@ -1,0 +1,10 @@
+parameter,S1,ST,ST_conf
+wind_capex,0.697,0.698,0.028
+aec_capex,0.188,0.189,0.008
+aec_eff,0.079,0.081,0.004
+wind_fom,0.012,0.012,0.001
+flh,0.011,0.011,0.000
+hvdc_loss,0.008,0.008,0.000
+hvdc_cost_km,0.003,0.003,0.000
+platform_capex,0.000,0.000,0.000
+pipe_cost_km,0.000,0.000,0.000

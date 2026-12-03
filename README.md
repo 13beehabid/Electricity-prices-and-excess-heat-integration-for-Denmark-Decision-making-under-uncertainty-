@@ -2,7 +2,7 @@
 
 Danish district heating is moving from fuels to electricity. Large heat pumps, electric boilers and surplus heat from new industries such as hydrogen production are replacing biomass and gas. That links the cost of heat to hourly electricity prices, and makes investment decisions depend on things nobody knows for certain: future price levels, weather, technology costs and how long a partner's plant will keep running.
 
-**Short read:** [the PDF report](report/District_heating_risk_analysis_report.pdf) explains every chart and result in plain terms, with links to the data sources and the research it builds on.
+**Short read:** [the PDF report](report/District_heating_risk_analysis_report.pdf) explains every chart and result in plain terms, with links to the data sources and the research it builds on. **Slides:** [a 12-slide summary](report/District_heating_risk_analysis.pptx) (PowerPoint).
 
 This repository shows how to put numbers on that uncertainty. It combines open hourly market and weather data with Monte Carlo simulation and global sensitivity analysis, and applies them to three questions. The work extends my PhD research on offshore wind and energy hubs in the North Sea.
 
@@ -45,7 +45,7 @@ data/                 hourly prices, offshore wind and temperature 2019-2025, wi
 01_price_data/        DK2 price analysis
 02_excess_heat/       excess heat model, Monte Carlo and Sobol analysis
 03_hydrogen_lcoh/     hydrogen cost model, Monte Carlo and Sobol analysis
-report/               PDF report explaining all results, and the script that builds it
+report/               PDF report explaining all results, the script that builds it, and a slide deck
 ```
 
 Each folder has a README with the full write-up, a Python script, a notebook, `results/` and `figures/`.
